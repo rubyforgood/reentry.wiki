@@ -1,6 +1,6 @@
 Welcome to the reentry wiki!
 
-User Stories:
+General User Stories:
 
 - As an end user I would like an easy interface to find health and human service information.
 - As a data aggregator I do not want to expose my internal database to outside systems.
