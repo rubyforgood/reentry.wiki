@@ -11,6 +11,8 @@ We have the advantage of using a fairy mature project in the Ohana API. It uses 
 
 We are currently using the demo API from San Mateo. We can stand up an Ohana API instance, transform the [DOJ List](https://www.justice.gov/usao-md/page/file/941351/download) into HSDS compliant csv files and populate the database with that data. 
 
+A ruby [gem](https://github.com/codeforamerica/ohanakapa-ruby) is available for consuming the ohana api.
+
 **Create a better search service**
 * Allows for user login
 * Allows a user to input a website/url
